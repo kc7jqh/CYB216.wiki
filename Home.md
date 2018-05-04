@@ -1,3 +1,6 @@
+Lee Truong
+Jared Hyde
+
 Welcome to the CYB216 wiki!
 This is a project for National University CYB-216, programming for cyber security.
 
